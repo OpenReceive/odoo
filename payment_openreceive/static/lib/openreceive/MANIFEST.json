@@ -1,6 +1,6 @@
 {
   "package": "@openreceive/elements",
-  "version": "0.6.15",
+  "version": "0.6.16",
   "files": {
     "openreceive-checkout.css": {
       "bytes": 222438,
@@ -8,7 +8,7 @@
     },
     "openreceive-checkout.js": {
       "bytes": 781816,
-      "sha256": "593ebcf93b5e6fe4aa1d1b2079a316804777312ead2a9e9ea37d7659f099b880"
+      "sha256": "14d323a5d1cf7fdec1ebbb7329ea65f05ec641c209bd08af13c0aac987fc2b50"
     },
     "openreceive-checkout.js.map": {
       "bytes": 1339419,
